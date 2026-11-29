@@ -12708,6 +12708,108 @@
    "issue": "2026-11-28",
    "item": "yefremov-2711",
    "url": "https://www.ukrinform.ua/rubric-ato/4189355-genstab-pidtverdiv-urazenna-v-tulskij-oblasti-zavodu-zadianogo-u-virobnictvi-paliva-dla-iskanderiv.html"
+  },
+  {
+   "id": "samara-lvds-2811",
+   "date": "2026-11-28",
+   "night": "27–28.11",
+   "object": "ЛВДС «Самара» (Транснефть)",
+   "place": "Просвіт, Самарська область",
+   "kind": "oil",
+   "territory": "russia",
+   "lat": 53.2,
+   "lng": 50.15,
+   "approx": true,
+   "result": "за СБУ — уражено, пожежа в резервуарному парку; за Міноборони України — порушено перекачування в регіоні; заяв влади Самарської області не знайдено",
+   "confirmed": {
+    "by": "СБУ (центр спецоперацій «Альфа»); Міноборони України",
+    "when": "28.11, 17:55 (Укрінформ)"
+   },
+   "local": "silent",
+   "issue": "2026-11-29",
+   "item": "samara-lvds-2811",
+   "url": "https://www.ukrinform.ua/rubric-ato/4189614-sbu-pidtverdila-urazenna-novosahtinskogo-npz-ta-naftovoi-stancii-u-samarskij-oblasti.html"
+  },
+  {
+   "id": "nurlino-lvds-2811",
+   "date": "2026-11-28",
+   "night": "27–28.11",
+   "object": "ЛВДС «Нурлино» (Транснефть)",
+   "place": "Нурлино, Башкортостан",
+   "kind": "oil",
+   "territory": "russia",
+   "lat": 54.73,
+   "lng": 55.96,
+   "approx": true,
+   "result": "за СБУ — уражено об’єкт магістральних нафтопроводів більш ніж за 1 200 км від кордону; за Міноборони України — зупинено перекачування в Башкортостані й Поволжі; заяв місцевої влади не знайдено",
+   "confirmed": {
+    "by": "СБУ (центр спецоперацій «Альфа»); Міноборони України",
+    "when": "28.11, 17:55 (Укрінформ)"
+   },
+   "local": "silent",
+   "issue": "2026-11-29",
+   "item": "nurlino-lvds-2811",
+   "url": "https://www.ukrinform.ua/rubric-ato/4189614-sbu-pidtverdila-urazenna-novosahtinskogo-npz-ta-naftovoi-stancii-u-samarskij-oblasti.html"
+  },
+  {
+   "id": "novoshakhtinsk-npz-2811",
+   "date": "2026-11-28",
+   "night": "27–28.11",
+   "object": "Новошахтинський НПЗ",
+   "place": "Новошахтинськ, Ростовська область",
+   "kind": "oil",
+   "territory": "russia",
+   "lat": 47.76,
+   "lng": 39.93,
+   "approx": true,
+   "result": "за СБУ — уражено, пожежа й вибухи; другий удар по заводу за тиждень; губернатор Юрій Слюсар визнав лише збиті дрони над Новошахтинськом, про пожежу чи пошкодження не говорив",
+   "confirmed": {
+    "by": "СБУ (центр спецоперацій «Альфа»); Міноборони України",
+    "when": "28.11, 17:55 (Укрінформ)"
+   },
+   "local": "silent",
+   "issue": "2026-11-29",
+   "item": "novoshakhtinsk-npz-2811",
+   "url": "https://www.ukrinform.ua/rubric-ato/4189614-sbu-pidtverdila-urazenna-novosahtinskogo-npz-ta-naftovoi-stancii-u-samarskij-oblasti.html"
+  },
+  {
+   "id": "rubikon-berdiansk-2811",
+   "date": "2026-11-28",
+   "night": "дата удару не вказана (повідомлено 28.11)",
+   "object": "Місце постійної дислокації підрозділу «Рубікон»",
+   "place": "Бердянськ, Запорізька область",
+   "kind": "military",
+   "territory": "occupied",
+   "lat": 46.76,
+   "lng": 36.8,
+   "approx": true,
+   "result": "за Угрупованням «Південь» — знищено навчальну базу пілотів, місця розміщення особового складу й склад дронів; попередньо понад 30 загиблих і близько 70 поранених (непідтверджено); окупаційна влада мовчить",
+   "confirmed": {
+    "by": "Угруповання військ «Південь»",
+    "when": "28.11, 18:38 (Укрінформ)"
+   },
+   "local": "silent",
+   "issue": "2026-11-29",
+   "item": "rubikon-berdiansk-2811",
+   "url": "https://www.ukrinform.ua/rubric-ato/4189628-sili-oboroni-pidtverdili-urazenna-kerivnogo-skladu-rosijskogo-rubikonu-v-berdansku.html"
+  },
+  {
+   "id": "kursk-snagost-2811",
+   "date": "2026-11-28",
+   "night": "28.11",
+   "object": "Скупчення особового складу й техніки",
+   "place": "Снагость, Курська область",
+   "kind": "logistics",
+   "territory": "russia",
+   "lat": 51.19,
+   "lng": 35.27,
+   "approx": true,
+   "result": "за 8-м корпусом ДШВ — удар дроном і HIMARS, заявлено 20 «нейтралізованих» і 5 одиниць техніки; офіційного підтвердження (Генштаб, СБУ тощо) немає; заяв влади Курської області не знайдено",
+   "confirmed": null,
+   "local": "silent",
+   "issue": "2026-11-29",
+   "item": "kursk-snagost-2811",
+   "url": "https://www.ukrinform.net/rubric-ato/4189610-ukrainian-forces-strike-russian-military-logistics-hub-in-kursk-region.html"
   }
  ],
  "coverage": {

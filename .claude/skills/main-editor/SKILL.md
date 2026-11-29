@@ -1,7 +1,7 @@
 ---
 name: main-editor
 argument-hint: "[article name or date/name]"
-description: Chief editor for the current issue — reads all of its data, finds the story and the contrasts, then edits the text four times, separately: a Ukrainian desk for Ukrainian readers, an English desk for foreign readers, a German desk for German-speaking readers and a French desk for French-speaking readers (adapted, not translated). Covers digest.json text and the issue's articles; pass an article (`<name>` or `<date>/<name>`) to edit only that article in depth. Use after a new issue is published or synced, or when the user says "main editor", "edit the issue", "editorial pass", "make it more readable", "add contrast", or asks to rewrite the digest/articles for UA, EN, DE or FR readers.
+description: Chief editor for the current issue — with no argument it first publishes the day's digest file (`npm run publish`) and runs the maps pipeline (`npm run maps` in war-orientyr-scrappers), then reads all of its data, finds the story and the contrasts, then edits the text four times, separately: a Ukrainian desk for Ukrainian readers, an English desk for foreign readers, a German desk for German-speaking readers and a French desk for French-speaking readers (adapted, not translated). Covers digest.json text and the issue's articles; pass an article (`<name>` or `<date>/<name>`) to edit only that article in depth. Use after a new issue is published or synced, or when the user says "main editor", "edit the issue", "editorial pass", "make it more readable", "add contrast", or asks to rewrite the digest/articles for UA, EN, DE or FR readers.
 ---
 
 # Main editor
@@ -12,7 +12,7 @@ Never change facts. No new numbers, events, sources or claims beyond what is in 
 
 ## Scope
 
-- No argument — the whole current issue: digest text and every article of its date.
+- No argument — first publish the day's issue and maps (§0), then the whole current issue: digest text and every article of its date.
 - An article — `<name>` (looked up under the current issue's date first, then any date) or `<date>/<name>`, e.g. `operation-vivaldi` or `2026-10-17/geran4`: edit only `public/articles/<date>/<name>/`; don't touch `digest.json` or `i18n/*.json`. If the name matches several folders or none, list the candidates and ask.
 
 ### Article mode
@@ -35,6 +35,16 @@ Do the five desks on the article alone, but deeper — there is no string-for-st
 - **Yours — new each issue:** `headline.title`, `headline.text`, `lede`; `sections[].items[]` `text` and `quote.uk/en` (and `local.said/who/when` in `deepstrikes`); `divergences.items[]` `title`, `a/b.claim`, `why`, `note`; `front.period`, `airDefense.period`, `airDefense.note`; `losses.gsTotal.source`; `sources[].title/note`; `unavailable`, `assumption`; and the issue's articles.
 - **Not yours — fixed:** `headline.kicker` («Головне»), `sections[].title`, `sbs.title/note/period/source/url`, `civilianStats.title/source/url`, `losses.caveat`, `losses.method.ru`, `divergences.intro`, `footer`, `since[].label/note`; the fixed word lists `front.directions[].name`, `sbs.categories[].label` and item `emoji`; date-derived `weekday`, `dateLabel`, `timeline[].night`; all UI strings (`lib/ui.ts`). Changing one changes it for every issue and breaks its stored translation, so leave it. If one reads wrong, mention it in the report instead.
 - **Rarely changed:** `losses.method.ua`, `civilianStats.lead`, `civilianStats.note`. Edit them only when this issue's data changed what they say (a new UN month, a new method), not for style.
+
+## 0. Publish the issue and the maps (full issue only)
+
+Runs before the desks when the skill is called with no argument; skip it in article mode. Run the steps in order and stop at the first failure — report it and ask before going on.
+
+1. **Find today's digest file.** The newest `digest-YYYY-MM-DD.json` in the war-orientyr root (`ls digest-*.json`). Its date — in the file name and in its `date` field — must be **today's date**. If there is no such file, or the newest is older (today is 29.11 and the file is `digest-2026-11-28.json`), or the two dates disagree: stop and ask the user for the new file. Don't publish an older or mismatched file.
+2. **Publish it:** `npm run publish -- digest-<today>.json` in `war-orientyr`. Same date as `public/digest.json` = a correction (nothing archived); an older date is refused — stop. Never add `--force` on your own: if publish refuses because `issues/<date>.json` differs, show the message and ask.
+3. **Maps:** `cd ../war-orientyr-scrappers && npm run maps` (the whole pipeline: scrape → build → check → publish to `public/maps/` → validate; several minutes, so run it in the background and wait for it to finish). If its cross-source check finds a hard error, `public/maps/maps.json` is not replaced — report the error and ask whether to go on with the old maps. Read `../war-orientyr-scrappers/logs/<today>.report.json` and put what matters (area jumps, sources out of date, DIVGEN claims DS/ISW don't confirm) into the chief desk's memo.
+4. **Validate:** `npm run validate` in `war-orientyr`. If it fails because `strikes.json` lacks a new `deepstrikes` item (“strikes map is behind digest.json”), add the entry yourself from the digest item — `id`/`item` = the item's id, `issue` = the issue date, `date`/`night` from the text, `object`/`place` (reuse the wording of earlier entries for the same site if any), `kind`/`territory`/`lat`/`lng`/`approx` from `geo`, `confirmed` (`by`, `when`), `local` = the item's `local.verdict`, a short `result` from the text, `url` = the confirming source's link — append it to `items` (`JSON.stringify(o, null, 1)`), run validate again and list the added ids in the report. Any other validate failure: stop and ask.
+5. Then go on with §1. New strings from the maps (`dsEvents`, DIVGEN titles) and new strikes count as daily data — the language desks translate them with the issue (§3–§5, §6 checks 0 for all).
 
 ## 1. Chief desk — read everything, pick the angle
 
