@@ -12810,6 +12810,45 @@
    "issue": "2026-11-29",
    "item": "kursk-snagost-2811",
    "url": "https://www.ukrinform.net/rubric-ato/4189610-ukrainian-forces-strike-russian-military-logistics-hub-in-kursk-region.html"
+  },
+  {
+   "id": "kuibyshevazot-1129",
+   "date": "2026-11-29",
+   "night": "ніч на 29.11",
+   "object": "Хімічне підприємство «КуйбишевАзот»",
+   "place": "Тольятті, Самарська область",
+   "kind": "defence-industry",
+   "territory": "russia",
+   "lat": 53.50889,
+   "lng": 49.42222,
+   "approx": true,
+   "result": "за ГУР — численні вибухи й масштабна пожежа; завод виробляє сировину для вибухівки й боєприпасів і поліаміди для ракетної промисловості; цифр руйнувань немає; губернатор говорив лише про збиті дрони",
+   "confirmed": {
+    "by": "ГУР МО України",
+    "when": "29.11, 14:05 (Слово і діло)"
+   },
+   "local": "silent",
+   "issue": "2026-11-30",
+   "item": "kuibyshevazot-1129",
+   "url": "https://www.slovoidilo.ua/2026/11/29/novyna/bezpeka/hur-pidtverdylo-udar-po-stratehichnomu-pidpryyemstvu-rf-tam-vyroblyayut"
+  },
+  {
+   "id": "kaluga-1130",
+   "date": "2026-11-30",
+   "night": "ніч на 30.11",
+   "object": "Промислове підприємство (не назване)",
+   "place": "Калузька область (позначка — Калуга)",
+   "kind": "defence-industry",
+   "territory": "russia",
+   "lat": 54.55,
+   "lng": 36.283,
+   "approx": true,
+   "result": "за 24 Каналом — уражено промислове підприємство, одна людина поранена (губернатор: госпіталізовано), повідомлення про загиблого не підтверджене; офіційного українського підтвердження немає",
+   "confirmed": null,
+   "local": "partial",
+   "issue": "2026-11-30",
+   "item": "kaluga-1130",
+   "url": "https://24tv.ua/ataka-rosiyu-30-listopada-2026-yaki-naslidki_n3216941"
   }
  ],
  "coverage": {
