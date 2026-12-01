@@ -12849,6 +12849,44 @@
    "issue": "2026-11-30",
    "item": "kaluga-1130",
    "url": "https://24tv.ua/ataka-rosiyu-30-listopada-2026-yaki-naslidki_n3216941"
+  },
+  {
+   "id": "yeysk-airfield-2930",
+   "date": "2026-11-29",
+   "night": "29.11 та ніч на 30.11",
+   "object": "Аеродром «Єйськ»",
+   "place": "Єйськ, Краснодарський край",
+   "kind": "airfield",
+   "territory": "russia",
+   "lat": 46.71,
+   "lng": 38.27,
+   "approx": true,
+   "result": "за Генштабом — уражено ангари для зберігання авіатехніки, паливний резервуар і ЗРК «Оса», що прикривав аеродром; масштаби збитків уточнюються",
+   "confirmed": {
+    "by": "Генштаб ЗСУ",
+    "when": "30.11 12:56"
+   },
+   "local": "silent",
+   "issue": "2026-12-01",
+   "item": "yeysk-airfield-2930",
+   "url": "https://www.ukrinform.ua/rubric-ato/4190023-sili-oboroni-urazili-aerodrom-ejsk-u-krasnodarskomu-krai.html"
+  },
+  {
+   "id": "perm-electro-3011",
+   "date": "2026-11-30",
+   "night": "30.11",
+   "object": "Завод «Електроважмаш-Привод»",
+   "place": "Пермський край",
+   "kind": "other",
+   "territory": "russia",
+   "lat": 58.01,
+   "lng": 56.23,
+   "approx": true,
+   "result": "за ASTRA — пожежа на підприємстві важкого електромашинобудування; причину офіційно не названо, офіційного українського підтвердження немає",
+   "confirmed": null,
+   "local": "silent",
+   "issue": "2026-12-01",
+   "item": "perm-electro-3011"
   }
  ],
  "coverage": {
