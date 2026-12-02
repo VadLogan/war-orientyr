@@ -12887,6 +12887,42 @@
    "local": "silent",
    "issue": "2026-12-01",
    "item": "perm-electro-3011"
+  },
+  {
+   "id": "kotovsk-0212",
+   "date": "2026-12-02",
+   "night": "ніч на 2.12",
+   "object": "ФКП «Тамбовский пороховой завод»",
+   "place": "Котовськ, Тамбовська область",
+   "kind": "defence-industry",
+   "territory": "russia",
+   "lat": 52.583,
+   "lng": 41.517,
+   "approx": true,
+   "result": "за Exilenova+ (через УНІАН) — атака дронів, пожежа на місці удару; губернатор: дрон влучив у дитсадок у Котовську, завод не названо; офіційного українського підтвердження немає",
+   "confirmed": null,
+   "local": "partial",
+   "issue": "2026-12-02",
+   "item": "kotovsk-0212",
+   "url": "https://unian.ua/war/u-rosiji-droni-atakuvali-tambovskiy-porohoviy-zavod-yakiy-zabezpechuye-rosiysku-armiyu-13577760.html"
+  },
+  {
+   "id": "azov-0212",
+   "date": "2026-12-02",
+   "night": "ніч на 2.12",
+   "object": "Порт Азов (два комерційні судна на рейді)",
+   "place": "Азов, Ростовська область",
+   "kind": "port",
+   "territory": "russia",
+   "lat": 47.10833,
+   "lng": 39.41806,
+   "approx": true,
+   "result": "губернатор: пошкоджено два комерційні судна на рейді, постраждалих і розливу немає; українського підтвердження немає",
+   "confirmed": null,
+   "local": "confirms",
+   "issue": "2026-12-02",
+   "item": "azov-0212",
+   "url": "https://www.interfax.ru/russia/1132762"
   }
  ],
  "coverage": {
