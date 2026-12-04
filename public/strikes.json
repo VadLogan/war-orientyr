@@ -12923,6 +12923,63 @@
    "issue": "2026-12-02",
    "item": "azov-0212",
    "url": "https://www.interfax.ru/russia/1132762"
+  },
+  {
+   "id": "taneko-0312",
+   "date": "2026-12-03",
+   "night": "ніч на 3.12",
+   "object": "НПЗ «Танеко»",
+   "place": "Нижньокамськ, Татарстан",
+   "kind": "oil",
+   "territory": "russia",
+   "lat": 55.64,
+   "lng": 51.82,
+   "approx": true,
+   "result": "Генштаб ЗСУ: пошкоджено установку первинної переробки нафти АВТ-9 і резервуар РВС-2000; мер Нижньокамська — пошкодження в промзоні, евакуація працівників трьох нафтохімічних підприємств, завод не названо",
+   "confirmed": {
+    "by": "Генштаб ЗСУ",
+    "when": "3.12 (до 13:37)"
+   },
+   "local": "partial",
+   "issue": "2026-12-04",
+   "item": "taneko-0312",
+   "url": "https://lb.ua/society/2026/12/03/785585_sili_oboroni_urazili_npz_taneko.html"
+  },
+  {
+   "id": "nizhny-sverdlov-0412",
+   "date": "2026-12-04",
+   "night": "ніч на 4.12",
+   "object": "Завод ім. Свердлова; арсенал Міноборони рф у Юганці",
+   "place": "Дзержинськ, Нижегородська область",
+   "kind": "defence-industry",
+   "territory": "russia",
+   "lat": 56.24,
+   "lng": 43.46,
+   "approx": true,
+   "result": "за ASTRA зі слів мешканців, Exilenova+ і Supernova+ — пожежа й детонації біля арсеналу в Юганці, удар по заводу Свердлова; Kyiv Independent не зміг перевірити; офіційного українського підтвердження немає",
+   "confirmed": null,
+   "local": "silent",
+   "issue": "2026-12-04",
+   "item": "nizhny-sverdlov-0412",
+   "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+  },
+  {
+   "id": "temryuk-0412",
+   "date": "2026-12-04",
+   "night": "ніч на 4.12",
+   "object": "Темрюцький морський порт",
+   "place": "Темрюк, Краснодарський край",
+   "kind": "port",
+   "territory": "russia",
+   "lat": 45.27,
+   "lng": 37.38,
+   "approx": true,
+   "result": "серія вибухів у порту; ASTRA за відкритими даними припускає ураження вантажного судна біля причалу; Kyiv Independent не зміг перевірити; офіційного українського підтвердження немає",
+   "confirmed": null,
+   "local": "silent",
+   "issue": "2026-12-04",
+   "item": "temryuk-0412",
+   "url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/"
   }
  ],
  "coverage": {
