@@ -12980,6 +12980,48 @@
    "issue": "2026-12-04",
    "item": "temryuk-0412",
    "url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/"
+  },
+  {
+   "id": "sverdlov-0412",
+   "date": "2026-12-04",
+   "night": "ніч на 4.12",
+   "object": "Завод ім. Свердлова",
+   "place": "Дзержинськ, Нижегородська область",
+   "kind": "defence-industry",
+   "territory": "russia",
+   "lat": 56.2389,
+   "lng": 43.46,
+   "approx": true,
+   "result": "Генштаб ЗСУ: вибухи й пожежа на одному з найбільших виробників вибухівки в росії, масштаб ушкоджень уточнюється; губернатор Нікітін — пошкоджено два підприємства без назв",
+   "confirmed": {
+    "by": "Генштаб ЗСУ",
+    "when": "4.12, Telegram"
+   },
+   "local": "partial",
+   "issue": "2026-12-05",
+   "item": "sverdlov-0412",
+   "url": "https://news.uaportal.com/ukr/section-news/news-zavod-sverdlova-v-rossii-porazhen-udarom-vsu-vzryivyi-i-pozhar-na-krupnejshem-zavode-boepripasov-04-12-2026.html"
+  },
+  {
+   "id": "grau-yuganets-0412",
+   "date": "2026-12-04",
+   "night": "ніч на 4.12",
+   "object": "53-й арсенал ГРАУ",
+   "place": "Юганець, Нижегородська область (позначка — Дзержинськ)",
+   "kind": "military",
+   "territory": "russia",
+   "lat": 56.2389,
+   "lng": 43.46,
+   "approx": true,
+   "result": "Генштаб ЗСУ: вибухи й пожежа в арсеналі, де виробляють фугасні авіабомби й відновлюють артилерійські гільзи",
+   "confirmed": {
+    "by": "Генштаб ЗСУ",
+    "when": "4.12, Telegram"
+   },
+   "local": "partial",
+   "issue": "2026-12-05",
+   "item": "grau-yuganets-0412",
+   "url": "https://news.uaportal.com/ukr/section-news/news-zavod-sverdlova-v-rossii-porazhen-udarom-vsu-vzryivyi-i-pozhar-na-krupnejshem-zavode-boepripasov-04-12-2026.html"
   }
  ],
  "coverage": {
